@@ -16,6 +16,10 @@ Funciona no celular e no computador, pode ser instalado na tela inicial (PWA) e 
   formas de pagamento, faltas e serviços mais feitos, por período
 - **Backup**: exportar/importar os dados em arquivo JSON
 
+## Desenvolvimento
+
+Veja o [guia de desenvolvimento](CONTRIBUTING.md).
+
 ## Como usar
 
 Os dados ficam salvos no navegador do aparelho (localStorage). Faça backup em **Ajustes**.

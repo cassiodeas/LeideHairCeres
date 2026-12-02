@@ -1,0 +1,28 @@
+name: Verificação
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Sintaxe do JavaScript
+        run: node --check app.js && node --check sw.js
+      - name: manifest.json válido
+        run: node -e "JSON.parse(require('fs').readFileSync('manifest.json','utf8'))"
+      - name: Arquivos do cache existem
+        run: |
+          node -e "
+            const fs = require('fs');
+            const src = fs.readFileSync('sw.js', 'utf8');
+            const files = JSON.parse(src.match(/FILES = (\[.*?\])/s)[1].replace(/'/g, '\"'));
+            const missing = files.filter(f => f !== './' && !fs.existsSync(f));
+            if (missing.length) { console.error('Faltando:', missing); process.exit(1); }
+          "
