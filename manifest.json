@@ -1,0 +1,10 @@
+{
+  "name": "Salão — Gestão",
+  "short_name": "Salão",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#faf7f9",
+  "theme_color": "#8e3b74",
+  "lang": "pt-BR",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
