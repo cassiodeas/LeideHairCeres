@@ -22,13 +22,21 @@ Respondidas pelo Cássio. Pendências da Leide no questionário `docs/Questionar
 | 16 | Acesso administrativo | Leide e Cássio, cada um com seu login, ambos com acesso total; registro de quem alterou o quê |
 | 17 | Nicolas | Acesso total, inclusive ao ambiente de produção. Haverá também um ambiente de teste para desenvolvimento |
 
-## Pendente (questionário da Leide)
+## Respostas da Leide (questionário, fotos em docs/questionario-respondido-p1.jpg e p2.jpg)
 
-1. Serviços: nome, duração, preço, pausa, encaixe
-2. Mostrar preço no app
-3. Almoço e intervalo entre clientes
-4. Paleta: Rosé Elegante ou Preto & Lilás
-5. Regras da fidelidade
-6. Tom das mensagens do WhatsApp
-7. Lembrete antes do horário
-8. Outros pedidos
+| Tema | Resposta |
+|---|---|
+| Serviços | 1 Progressiva 3–5h, a partir de R$ 200, pausa após 1h (duração ?) · 2 Corte 1h R$ 80 · 3 [nome ilegível, "Hidra…"?] 30 min R$ 30 · 4 Coloração 1h30 R$ 60, pausa 30 min (início ?) · 5 Escova + lavagem 1h R$ 60 · 6 Corte + hidratação + escova 1h30 R$ 160, pausa 15 min (início ?) · 7 Lavagem 15 min R$ 20 |
+| Preço no app | Só **produtos** terão preço no app. Mostrar ou não o preço de cada **serviço** é a Leide quem define (opção por serviço) |
+| Intervalos | 15 min entre clientes. Sem horário de almoço fixo: a Leide bloqueia na agenda quando quiser. Sábado até 13h |
+| Cores | Rosé Elegante |
+| Fidelidade | Manual: a Leidiana decide caso a caso, porque conhece cada cliente. Ela quer mimo no aniversário; indicação só vale depois que a amiga for atendida. O app dá as ferramentas (aniversariantes, indicações, anotações), sem regras automáticas |
+| Mensagens | Curtas e diretas, no estilo "Agendado" |
+| Lembrete | Na véspera e no mesmo dia de manhã |
+
+## Ainda em aberto
+
+- Nome do serviço 3
+- Produtos no app (o que é, como funciona a venda)
+- Pausas: duração da pausa da progressiva; início das pausas da coloração e do combo 6
+- Quais serviços cabem como encaixe
