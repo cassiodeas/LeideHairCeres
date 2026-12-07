@@ -34,9 +34,15 @@ Respondidas pelo Cássio. Pendências da Leide no questionário `docs/Questionar
 | Mensagens | Curtas e diretas, no estilo "Agendado" |
 | Lembrete | Na véspera e no mesmo dia de manhã |
 
+## Decisões complementares (07/12)
+
+| Tema | Decisão |
+|---|---|
+| Campos em branco no questionário | Valem 0 |
+| Pausas | Coloração: pausa de 30 min logo no início · Corte + hidratação + escova: pausa de 15 min logo no início · Progressiva: **sem pausa** (bloqueia o tempo todo) · demais: sem pausa |
+| Produtos | Vitrine: foto, nome e preço; botão "Tenho interesse" abre o WhatsApp da Leide com mensagem pronta. Sem pagamento no app |
+
 ## Ainda em aberto
 
 - Nome do serviço 3
-- Produtos no app (o que é, como funciona a venda)
-- Pausas: duração da pausa da progressiva; início das pausas da coloração e do combo 6
 - Quais serviços cabem como encaixe
