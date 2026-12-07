@@ -26,7 +26,7 @@ Respondidas pelo Cássio. Pendências da Leide no questionário `docs/Questionar
 
 | Tema | Resposta |
 |---|---|
-| Serviços | 1 Progressiva 3–5h, a partir de R$ 200, pausa após 1h (duração ?) · 2 Corte 1h R$ 80 · 3 [nome ilegível, "Hidra…"?] 30 min R$ 30 · 4 Coloração 1h30 R$ 60, pausa 30 min (início ?) · 5 Escova + lavagem 1h R$ 60 · 6 Corte + hidratação + escova 1h30 R$ 160, pausa 15 min (início ?) · 7 Lavagem 15 min R$ 20 |
+| Serviços | 1 Progressiva 3–5h, a partir de R$ 200, pausa após 1h (duração ?) · 2 Corte 1h R$ 80 · 3 Hidratação 30 min R$ 30 · 4 Coloração 1h30 R$ 60, pausa 30 min (início ?) · 5 Escova + lavagem 1h R$ 60 · 6 Corte + hidratação + escova 1h30 R$ 160, pausa 15 min (início ?) · 7 Lavagem 15 min R$ 20 |
 | Preço no app | Só **produtos** terão preço no app. Mostrar ou não o preço de cada **serviço** é a Leide quem define (opção por serviço) |
 | Intervalos | 15 min entre clientes. Sem horário de almoço fixo: a Leide bloqueia na agenda quando quiser. Sábado até 13h |
 | Cores | Rosé Elegante |
@@ -40,9 +40,10 @@ Respondidas pelo Cássio. Pendências da Leide no questionário `docs/Questionar
 |---|---|
 | Campos em branco no questionário | Valem 0 |
 | Pausas | Coloração: pausa de 30 min logo no início · Corte + hidratação + escova: pausa de 15 min logo no início · Progressiva: **sem pausa** (bloqueia o tempo todo) · demais: sem pausa |
+| Serviço 3 | Hidratação (30 min, R$ 30) |
+| Encaixes | Só a Lavagem (15 min), e só na pausa da Coloração (30 min) |
 | Produtos | Vitrine: foto, nome e preço; botão "Tenho interesse" abre o WhatsApp da Leide com mensagem pronta. Sem pagamento no app |
 
 ## Ainda em aberto
 
-- Nome do serviço 3
-- Quais serviços cabem como encaixe
+Nada. Entrevista concluída em 07/12/2026.
