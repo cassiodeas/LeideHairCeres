@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=390">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--p:#a3456a;--p-d:#7e2f4f;--pc:#f8e6ed;--on-pc:#5e1f39;--bg:#fff;--sf:#f7f3f5;--tx:#231a1f;--mu:#6a5862;--ln:#ece4e8}
+*{box-sizing:border-box;margin:0}
+body{width:390px;height:844px;overflow:hidden;font-family:Figtree,sans-serif;color:var(--tx);background:var(--bg);font-size:16px;position:relative}
+.top{padding:50px 20px 0;display:flex;align-items:center;gap:12px}
+.mark{width:48px;height:48px;border-radius:14px;background:var(--p);display:grid;place-items:center}
+.mark svg{width:32px;height:32px}
+.top h1{font-size:22px;font-weight:800;letter-spacing:-.01em}
+.top p{font-size:14px;color:var(--mu);margin-top:1px}
+.open{margin:14px 20px 0;display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--mu)}
+.open i{width:8px;height:8px;border-radius:50%;background:#1f8a5b}
+.open b{color:#17704a;font-weight:700}
+.cta{margin:16px 20px 0;width:calc(100% - 40px);border:0;border-radius:14px;background:var(--p);color:#fff;font:700 18px Figtree;padding:17px;display:flex;align-items:center;justify-content:center;gap:10px}
+.cta svg{width:20px;height:20px}
+.sec{margin:22px 20px 0}
+.sec h2{font-size:17px;font-weight:700;display:flex;justify-content:space-between;align-items:baseline}
+.sec h2 a{font-size:14px;color:var(--p);font-weight:700;text-decoration:none}
+.next{margin-top:10px;background:var(--sf);border-radius:16px;padding:14px 16px;display:flex;gap:14px;align-items:center}
+.date{width:52px;text-align:center;background:#fff;border-radius:12px;padding:7px 0;border:1px solid var(--ln)}
+.date small{display:block;font-size:12px;color:var(--mu);font-weight:600;text-transform:uppercase}
+.date b{font-size:21px;font-weight:800}
+.next .w{font-weight:700}
+.next .d{font-size:14px;color:var(--mu);margin-top:1px}
+.st{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font-size:13px;font-weight:700;color:#8a5a00}
+.st i{width:7px;height:7px;border-radius:50%;background:#d09100}
+.list{margin-top:6px}
+.it{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--ln)}
+.ph{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,#e9cbd6,#c98ea5);flex:none}
+.it .w{font-weight:600}
+.it .d{font-size:14px;color:var(--mu)}
+.it .pr{margin-left:auto;font-weight:700;font-size:15px}
+.nav{position:absolute;left:0;right:0;bottom:0;height:80px;border-top:1px solid var(--ln);background:#fff;display:flex;padding-bottom:12px}
+.nav div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:12px;font-weight:600;color:var(--mu)}
+.nav svg{width:24px;height:24px}
+.nav .on{color:var(--on-pc)}
+.nav .on span.pill{background:var(--pc);border-radius:99px;padding:3px 18px;display:grid;place-items:center}
+</style></head><body>
+<header class="top">
+ <div class="mark"><svg viewBox="0 0 52 52" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"><path d="M9 9v33h11"/><path d="M27 9v33M43 9v33"/><path d="M24 27c5-4 9 3 14-1 3-2 6-3 10-1" stroke-width="2.4"/></svg></div>
+ <div><h1>Leide Hair</h1><p>Centro, Ceres-GO · só com horário marcado</p></div>
+</header>
+<div class="open"><i></i><b>Aberto agora</b> · hoje até 19h</div>
+<button class="cta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Agendar horário</button>
+<section class="sec"><h2>Seu próximo horário</h2>
+ <div class="next"><div class="date"><small>sex</small><b>18</b></div>
+  <div><div class="w">Escova + lavagem</div><div class="d">14:00 às 15:00</div><div class="st"><i></i>Aguardando a Leide confirmar</div></div></div>
+</section>
+<section class="sec"><h2>Serviços <a>Ver todos (7)</a></h2>
+ <div class="list">
+  <div class="it"><div class="ph"></div><div><div class="w">Progressiva</div><div class="d">3h a 5h</div></div><div class="pr">a partir de R$ 200</div></div>
+  <div class="it"><div class="ph" style="background:linear-gradient(135deg,#f0d7df,#d7a3b5)"></div><div><div class="w">Corte</div><div class="d">1h</div></div><div class="pr">R$ 80</div></div>
+ </div>
+</section>
+<nav class="nav">
+ <div class="on"><span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg></span>Início</div>
+ <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="7" cy="7" r="3"/><circle cx="7" cy="17" r="3"/><path d="M9.5 8.5 20 18M9.5 15.5 20 6"/></svg>Serviços</div>
+ <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Meus horários</div>
+ <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Salão</div>
+</nav>
+</body></html>

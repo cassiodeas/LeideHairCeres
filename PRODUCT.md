@@ -47,6 +47,7 @@ Um salão de **uma profissional só**, que atende **apenas com horário marcado*
 - Paleta escolhida pela Leide: **"Rosé Elegante"** (restrição de marca; os valores exatos são definidos na criação do visual).
 - Voz das mensagens: **curta e direta**, como a Leide escreve ("Agendado").
 - **Nunca escrever a palavra "formol"** em nenhum texto, nem para dizer que não tem.
+- **Visual no padrão dos apps de agenda** (escolhido pelo Cássio em 16/12/2026, no shape da tarefa 1.2): telas que a cliente já sabe usar, sem invenção. A régua de qualidade é **Booksy** (fluxo de agendar) e **Nubank** (clareza, cor única forte, letra grande). O padrão é executado com capricho total, não como versão "simples". A marca entra pela paleta Rosé Elegante e pelo logo Fio, não por layout diferente.
 
 ## Evidence on Hand
 

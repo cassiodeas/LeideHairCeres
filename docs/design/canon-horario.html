@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=390">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--p:#a3456a;--p-d:#7e2f4f;--pc:#f8e6ed;--on-pc:#5e1f39;--bg:#fff;--sf:#f7f3f5;--tx:#231a1f;--mu:#6a5862;--ln:#ece4e8}
+*{box-sizing:border-box;margin:0}
+body{width:390px;height:844px;overflow:hidden;font-family:Figtree,sans-serif;color:var(--tx);background:var(--bg);font-size:16px;position:relative}
+.bar{padding:48px 12px 0;display:flex;align-items:center;gap:4px}
+.bk{width:48px;height:48px;display:grid;place-items:center;border-radius:50%}
+.bk svg{width:24px;height:24px}
+.bar h1{font-size:19px;font-weight:700}
+.steps{margin:8px 20px 0;display:flex;gap:6px}
+.steps i{flex:1;height:4px;border-radius:4px;background:var(--ln)}
+.steps i.on{background:var(--p)}
+.stl{margin:8px 20px 0;font-size:13px;color:var(--mu);font-weight:600}
+.svc{margin:14px 20px 0;padding:12px 14px;border:1px solid var(--ln);border-radius:14px;display:flex;justify-content:space-between;align-items:center}
+.svc b{font-weight:700}
+.svc span{font-size:14px;color:var(--mu)}
+.svc a{font-size:14px;color:var(--p);font-weight:700}
+.mon{margin:18px 20px 0;font-weight:700;font-size:17px}
+.days{display:flex;gap:8px;padding:10px 20px 0;overflow:hidden}
+.d{flex:none;width:58px;height:72px;border-radius:14px;border:1px solid var(--ln);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.d small{font-size:12px;color:var(--mu);font-weight:600;text-transform:uppercase}
+.d b{font-size:20px;font-weight:800;margin-top:2px}
+.d.sel{background:var(--p);border-color:var(--p);color:#fff}
+.d.sel small{color:#f6dbe6}
+.d.off{background:var(--sf);border-color:var(--sf);color:#b4a6ad}
+.d.off small{color:#b4a6ad}
+.d.off b{font-weight:600}
+.grp{margin:20px 20px 0;font-size:14px;font-weight:700;color:var(--mu)}
+.grid{margin:8px 20px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.s{height:50px;border-radius:12px;border:1px solid #d9c9d0;display:grid;place-items:center;font-weight:600;font-size:17px}
+.s.sel{background:var(--pc);border:2px solid var(--p);color:var(--on-pc);font-weight:800}
+.s.no{border-style:dashed;border-color:var(--ln);color:#bdb0b6;text-decoration:line-through}
+.foot{position:absolute;left:0;right:0;bottom:0;padding:14px 20px 28px;border-top:1px solid var(--ln);background:#fff}
+.sum{display:flex;justify-content:space-between;font-size:15px;margin-bottom:10px}
+.sum b{font-weight:700}
+.sum span{color:var(--mu)}
+.cta{width:100%;border:0;border-radius:14px;background:var(--p);color:#fff;font:700 18px Figtree;padding:17px}
+</style></head><body>
+<header class="bar">
+ <div class="bk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5 8 12l7 7"/></svg></div>
+ <h1>Escolher horário</h1>
+</header>
+<div class="steps"><i class="on"></i><i class="on"></i><i></i></div>
+<div class="stl">Passo 2 de 3 · Dia e hora</div>
+<div class="svc"><div><b>Escova + lavagem</b><br><span>1h · R$ 60</span></div><a>Trocar</a></div>
+<div class="mon">Dezembro</div>
+<div class="days">
+ <div class="d off"><small>qua</small><b>16</b></div>
+ <div class="d off"><small>qui</small><b>17</b></div>
+ <div class="d sel"><small>sex</small><b>18</b></div>
+ <div class="d"><small>sáb</small><b>19</b></div>
+ <div class="d off"><small>dom</small><b>20</b></div>
+ <div class="d"><small>seg</small><b>21</b></div>
+</div>
+<div class="grp">Manhã</div>
+<div class="grid"><div class="s">09:00</div><div class="s no">09:30</div><div class="s">10:00</div><div class="s">10:30</div></div>
+<div class="grp">Tarde</div>
+<div class="grid"><div class="s">13:30</div><div class="s sel">14:00</div><div class="s">15:30</div><div class="s">16:00</div><div class="s">17:30</div></div>
+<div class="foot">
+ <div class="sum"><b>Sex, 18 de dez · 14:00 às 15:00</b><span>R$ 60</span></div>
+ <button class="cta">Continuar</button>
+</div>
+</body></html>
