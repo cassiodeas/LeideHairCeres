@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8">
+<style>
+  body { margin: 0; padding: 28px 32px 36px; background: #faf6f7; font-family: "DejaVu Sans", Arial, sans-serif; color: #3a2e33; width: 1840px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  .lead { color: #7c6b72; font-size: 14px; margin: 0 0 18px; }
+  h2 { font-size: 18px; margin: 22px 0 10px; color: #9b5b72; }
+  h2 small { color: #8a7a80; font-weight: normal; font-size: 13px; }
+  .row { display: flex; gap: 18px; flex-wrap: wrap; }
+  .tela { width: 205px; }
+  .cap { font-size: 12.5px; font-weight: 700; margin: 0 0 6px; }
+  .cap .n { display: inline-block; background: #b9788f; color: #fff; border-radius: 50%; width: 19px; height: 19px; text-align: center; line-height: 19px; font-size: 11px; margin-right: 4px; }
+  .phone { border: 2px solid #cdbcc3; border-radius: 22px; background: #fff; height: 400px; padding: 14px 11px; box-sizing: border-box; overflow: hidden; position: relative; font-size: 10.5px; }
+  .phone.leide { border-color: #b9a2ac; background: #fffdfd; }
+  .top { font-weight: 700; font-size: 12px; margin-bottom: 9px; display: flex; justify-content: space-between; }
+  .logo { width: 54px; height: 54px; border-radius: 50%; background: #f0dde4; margin: 8px auto 6px; display: flex; align-items: center; justify-content: center; font-weight: 700; color: #9b5b72; font-size: 17px; }
+  .c { text-align: center; }
+  .btn { background: #b9788f; color: #fff; border-radius: 9px; padding: 8px; text-align: center; font-weight: 700; margin: 6px 0; }
+  .btn.sec { background: #f3e6eb; color: #9b5b72; }
+  .btn.wa { background: #3f9b6a; }
+  .btn.red { background: #f6e1e1; color: #b04a4a; }
+  .card { border: 1px solid #ecdfe4; border-radius: 9px; padding: 7px 8px; margin: 5px 0; display: flex; gap: 7px; align-items: center; }
+  .card .ph { width: 30px; height: 30px; border-radius: 6px; background: #efe3e8; flex: none; }
+  .card .t { font-weight: 700; }
+  .card .s { color: #8a7a80; font-size: 9.5px; }
+  .grid4 { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; margin-top: 8px; }
+  .mini { background: #f7eff2; border-radius: 8px; padding: 6px 4px; text-align: center; font-size: 9.5px; color: #7c5a67; }
+  .days { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; }
+  .day { border: 1px solid #e2d2d9; border-radius: 8px; padding: 7px 2px; text-align: center; }
+  .day b { display: block; font-size: 13px; }
+  .day.off { opacity: .35; }
+  .day.sel, .slot.sel { background: #b9788f; color: #fff; border-color: #b9788f; }
+  .slots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; }
+  .slot { border: 1px solid #e2d2d9; border-radius: 7px; padding: 6px 0; text-align: center; font-weight: 700; }
+  .field { border: 1px solid #e2d2d9; border-radius: 7px; padding: 7px; color: #a3949a; margin: 4px 0 7px; }
+  .lbl { color: #7c6b72; font-size: 9.5px; }
+  .check { display: flex; gap: 5px; font-size: 9.2px; color: #5b4a51; margin: 6px 0; }
+  .check i { width: 11px; height: 11px; border: 1.5px solid #9b5b72; border-radius: 3px; flex: none; background: #b9788f; }
+  .ok { width: 46px; height: 46px; border-radius: 50%; background: #f3e6eb; margin: 40px auto 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; color: #9b5b72; }
+  .badge { background: #fbeec9; color: #8a6514; border-radius: 99px; padding: 2px 7px; font-size: 9px; font-weight: 700; }
+  .badge.g { background: #def1e6; color: #2e7a51; }
+  .sect { font-weight: 700; font-size: 10px; color: #9b5b72; margin: 8px 0 3px; text-transform: uppercase; letter-spacing: .4px; }
+  .hl { background: #fff6e6; border-color: #f0d9a8; }
+  .cal { display: grid; grid-template-columns: 26px repeat(6, 1fr); gap: 2px; font-size: 8.5px; }
+  .cal div { height: 20px; border-radius: 3px; background: #f8f2f4; }
+  .cal .h { background: none; color: #8a7a80; }
+  .cal .b { background: #e8c9d4; } .cal .x { background: repeating-linear-gradient(45deg,#eee,#eee 3px,#ddd 3px,#ddd 6px); }
+  .kpi { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
+  .kpi div { background: #f7eff2; border-radius: 8px; padding: 7px; }
+  .kpi b { display: block; font-size: 14px; color: #9b5b72; }
+  .bar { height: 9px; background: #e8c9d4; border-radius: 3px; margin: 3px 0 6px; }
+  .toggle { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #f0e6ea; padding: 7px 0; }
+  .sw { width: 26px; height: 14px; border-radius: 99px; background: #ddd; position: relative; }
+  .sw.on { background: #b9788f; }
+  .nav { position: absolute; left: 0; right: 0; bottom: 0; display: flex; border-top: 1px solid #f0e6ea; font-size: 8.5px; color: #8a7a80; background: #fff; }
+  .nav span { flex: 1; text-align: center; padding: 7px 0; } .nav .a { color: #9b5b72; font-weight: 700; }
+  .flow { color: #b9788f; font-size: 22px; align-self: center; margin: 0 -10px; }
+  .note { font-size: 12px; color: #7c6b72; margin-top: 18px; }
+</style></head><body>
+<h1>Leide Hair · Resumo visual das telas (V1)</h1>
+<p class="lead">Rascunho de estrutura: mostra <b>o que tem em cada tela</b>. Cores, fontes e o logo "Fio" entram na etapa 3 (Impeccable), quando você vai ver 2 opções de visual.</p>
+
+<h2>Área da cliente <small>· pelo celular, sem login · fluxo de agendamento: 1 → 2 → 3 → 4 → 5 → 6</small></h2>
+<div class="row">
+  <div class="tela"><p class="cap"><span class="n">1</span>Início</p><div class="phone">
+    <div class="logo">LH</div><div class="c"><b>Leide Hair</b><div class="s" style="color:#8a7a80">Ceres-GO · só com horário marcado</div></div>
+    <div class="btn" style="margin-top:12px">Agendar horário</div>
+    <div class="btn sec">Serviços</div><div class="btn sec">Produtos</div><div class="btn sec">Meus horários</div>
+    <div class="grid4"><div class="mini">📍 Como chegar</div><div class="mini">📷 Instagram</div><div class="mini">⭐ Avaliar no Google</div><div class="mini">💬 WhatsApp</div></div>
+  </div></div>
+  <div class="tela"><p class="cap"><span class="n">2</span>Escolher serviço</p><div class="phone">
+    <div class="top">‹ Qual serviço?</div>
+    <div class="card"><div class="ph"></div><div><div class="t">Corte</div><div class="s">1h · R$ 80</div></div></div>
+    <div class="card"><div class="ph"></div><div><div class="t">Escova + lavagem</div><div class="s">1h · R$ 60</div></div></div>
+    <div class="card"><div class="ph"></div><div><div class="t">Progressiva</div><div class="s">3 a 5h · a partir de R$ 200</div></div></div>
+    <div class="card"><div class="ph"></div><div><div class="t">Coloração</div><div class="s">1h30</div></div></div>
+    <div class="card"><div class="ph"></div><div><div class="t">Hidratação</div><div class="s">30 min · R$ 30</div></div></div>
+    <div class="s" style="color:#8a7a80;margin-top:6px">Preço aparece só se a Leide ativar</div>
+  </div></div>
+  <div class="tela"><p class="cap"><span class="n">3</span>Escolher dia</p><div class="phone">
+    <div class="top">‹ Qual dia?</div><div class="s" style="color:#8a7a80;margin-bottom:7px">Escova + lavagem · 1h</div>
+    <div class="days">
+      <div class="day">qua<b>10</b></div><div class="day sel">qui<b>11</b></div><div class="day">sex<b>12</b></div>
+      <div class="day">sáb<b>13</b></div><div class="day off">dom<b>14</b></div><div class="day off">seg<b>15</b><span style="font-size:8px">lotado</span></div>
+    </div>
+    <div class="s" style="color:#8a7a80;margin-top:10px">De 2 a 7 dias à frente. Dias sem vaga ficam apagados.</div>
+  </div></div>
+  <div class="tela"><p class="cap"><span class="n">4</span>Escolher horário</p><div class="phone">
+    <div class="top">‹ Qual horário?</div><div class="s" style="color:#8a7a80;margin-bottom:7px">qui, 11/12</div>
+    <div class="slots"><div class="slot">09:00</div><div class="slot">10:30</div><div class="slot sel">14:00</div><div class="slot">15:00</div><div class="slot">16:30</div><div class="slot">17:30</div></div>
+    <div class="s" style="color:#8a7a80;margin-top:10px">Só aparecem horários livres (com 15 min entre clientes).</div>
+  </div></div>
+  <div class="tela"><p class="cap"><span class="n">5</span>Seus dados</p><div class="phone">
+    <div class="top">‹ Quase lá</div>
+    <div class="card hl"><div><div class="t">Escova + lavagem</div><div class="s">qui 11/12 · 14h00</div></div></div>
+    <div class="lbl">Seu nome</div><div class="field">Maria Silva</div>
+    <div class="lbl">Seu WhatsApp</div><div class="field">(62) 9 ____-____</div>
+    <div class="check"><i></i>Concordo que o Leide Hair guarde meu nome, WhatsApp e histórico de atendimentos para agendamentos.</div>
+    <div class="btn" style="margin-top:12px">Pedir horário</div>
+  </div></div>
+  <div class="tela"><p class="cap"><span class="n">6</span>Pedido enviado</p><div class="phone">
+    <div class="ok">✓</div><div class="c"><b>Pedido enviado!</b><p style="color:#7c6b72">A Leide vai confirmar pelo WhatsApp.</p></div>
+    <div class="card"><div><div class="t">Escova + lavagem</div><div class="s">qui 11/12 · 14h00</div></div><span class="badge" style="margin-left:auto">Aguardando</span></div>
+    <div class="btn sec" style="margin-top:14px">Voltar ao início</div>
+  </div></div>
+  <div class="tela"><p class="cap"><span class="n">7</span>Meus horários / link</p><div class="phone">
+    <div class="top">Seu horário</div>
+    <div class="card"><div><div class="t">Escova + lavagem</div><div class="s">qui 11/12 · 14h00</div></div><span class="badge g" style="margin-left:auto">Confirmado</span></div>
+    <div class="s" style="color:#7c6b72;margin:8px 0">Av. Leopoldina Salgado, 498A<br>Centro, Ceres-GO</div>
+    <div class="btn sec">📍 Como chegar</div>
+    <div class="btn wa">💬 Remarcar ou cancelar</div>
+    <div class="s" style="color:#8a7a80;margin-top:6px">Abre o WhatsApp da Leide com a mensagem pronta.</div>
+  </div></div>
+  <div class="tela"><p class="cap"><span class="n">8</span>Produtos</p><div class="phone">
+    <div class="top">‹ Produtos</div>
+    <div class="card"><div class="ph"></div><div><div class="t">Máscara X</div><div class="s">R$ 45</div></div></div>
+    <div class="btn wa" style="padding:5px;font-size:9.5px">Tenho interesse</div>
+    <div class="card"><div class="ph"></div><div><div class="t">Óleo Y</div><div class="s">R$ 38</div></div></div>
+    <div class="btn wa" style="padding:5px;font-size:9.5px">Tenho interesse</div>
+    <div class="s" style="color:#8a7a80;margin-top:6px">Pagamento no salão, como hoje.</div>
+  </div></div>
+</div>
+
+<h2>Área da Leide <small>· com senha, só no celular · Leide e Cássio, cada um com login</small></h2>
+<div class="row">
+  <div class="tela"><p class="cap"><span class="n">9</span>Entrar</p><div class="phone leide">
+    <div class="logo">LH</div><div class="c"><b>Área da Leide</b></div>
+    <div class="lbl" style="margin-top:14px">E-mail</div><div class="field">leide@...</div>
+    <div class="lbl">Senha</div><div class="field">••••••</div>
+    <div class="btn">Entrar</div><div class="c s" style="color:#8a7a80">Fica conectado neste celular</div>
+  </div></div>
+  <div class="tela"><p class="cap"><span class="n">10</span>Hoje</p><div class="phone leide">
+    <div class="top">Hoje · qui 11/12 <span>🔔</span></div>
+    <div class="sect">Aguardando (2)</div>
+    <div class="card hl"><div><div class="t">Maria · Escova</div><div class="s">sex 12/12 · 14h</div></div><span class="badge" style="margin-left:auto">Novo</span></div>
+    <div class="card hl"><div><div class="t">Ana · Escova</div><div class="s">sex 12/12 · 14h</div></div><span class="badge" style="margin-left:auto">Novo</span></div>
+    <div class="sect">Agenda de hoje</div>
+    <div class="card"><div><div class="t">09:00 Joana</div><div class="s">Coloração</div></div></div>
+    <div class="card"><div><div class="t">09:00 Bia</div><div class="s">Lavagem (encaixe)</div></div></div>
+    <div class="sect">Lembretes</div>
+    <div class="card"><div class="s">Lembrar hoje (3) · amanhã (4)</div><span style="margin-left:auto">💬</span></div>
+    <div class="nav"><span class="a">Hoje</span><span>Agenda</span><span>Clientes</span><span>Mais</span></div>
+  </div></div>
+  <div class="tela"><p class="cap"><span class="n">11</span>Pedido</p><div class="phone leide">
+    <div class="top">‹ Pedido</div>
+    <div class="card"><div><div class="t">Maria Silva</div><div class="s">(62) 9 8888-7777 · 3ª visita</div></div></div>
+    <div class="card"><div><div class="t">Escova + lavagem</div><div class="s">sex 12/12 · 14h00–15h00</div></div></div>
+    <div class="s" style="color:#b07a14;margin:6px 0">⚠ Outro pedido para este horário (Ana)</div>
+    <div class="btn wa">✓ Aprovar e avisar no WhatsApp</div>
+    <div class="btn red">Recusar</div>
+    <div class="s" style="color:#8a7a80;margin-top:6px">Depois de aprovar: "Avisar Ana que o horário foi preenchido?" com 3 horários livres sugeridos.</div>
+  </div></div>
+  <div class="tela"><p class="cap"><span class="n">12</span>Agenda</p><div class="phone leide">
+    <div class="top">‹ Semana 8–13/12 ›</div>
+    <div class="cal">
+      <div class="h"></div><div class="h">seg</div><div class="h">ter</div><div class="h">qua</div><div class="h">qui</div><div class="h">sex</div><div class="h">sáb</div>
+      <div class="h">9h</div><div class="b"></div><div></div><div class="b"></div><div class="b"></div><div></div><div class="b"></div>
+      <div class="h">10h</div><div class="b"></div><div></div><div class="b"></div><div></div><div></div><div class="b"></div>
+      <div class="h">11h</div><div></div><div class="b"></div><div class="b"></div><div></div><div class="b"></div><div></div>
+      <div class="h">12h</div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div></div>
+      <div class="h">14h</div><div class="b"></div><div class="b"></div><div></div><div class="b"></div><div class="b"></div><div></div>
+      <div class="h">15h</div><div></div><div class="b"></div><div></div><div class="b"></div><div class="b"></div><div></div>
+      <div class="h">16h</div><div class="b"></div><div></div><div></div><div></div><div></div><div></div>
+    </div>
+    <div class="s" style="color:#8a7a80;margin:6px 0">▒ = bloqueado (almoço, folga)</div>
+    <div class="btn sec">+ Bloquear horário</div>
+    <div class="nav"><span>Hoje</span><span class="a">Agenda</span><span>Clientes</span><span>Mais</span></div>
+  </div></div>
+  <div class="tela"><p class="cap"><span class="n">13</span>Clientes</p><div class="phone leide">
+    <div class="top">‹ Maria Silva</div>
+    <div class="s" style="color:#7c6b72">(62) 9 8888-7777 · 💬</div>
+    <div class="sect">Histórico</div>
+    <div class="card"><div><div class="t">Escova + lavagem</div><div class="s">12/12/26 · R$ 60</div></div></div>
+    <div class="card"><div><div class="t">Coloração</div><div class="s">03/10/26 · R$ 60</div></div></div>
+    <div class="sect">Anotações</div><div class="field" style="height:34px">Prefere água morna...</div>
+    <div class="btn red">Apagar dados desta cliente</div>
+    <div class="nav"><span>Hoje</span><span>Agenda</span><span class="a">Clientes</span><span>Mais</span></div>
+  </div></div>
+  <div class="tela"><p class="cap"><span class="n">14</span>Serviços e produtos</p><div class="phone leide">
+    <div class="top">‹ Coloração</div>
+    <div class="card"><div class="ph" style="width:44px;height:44px"></div><div class="s">Trocar foto</div></div>
+    <div class="lbl">Duração</div><div class="field">1h30</div>
+    <div class="lbl">Preço</div><div class="field">R$ 60</div>
+    <div class="toggle"><span>Mostrar preço no app</span><span class="sw"></span></div>
+    <div class="toggle"><span>Pausa: 30 min no início</span><span class="sw on"></span></div>
+    <div class="toggle"><span>Pode ser encaixe</span><span class="sw"></span></div>
+    <div class="btn">Salvar</div>
+  </div></div>
+  <div class="tela"><p class="cap"><span class="n">15</span>Resumo do mês</p><div class="phone leide">
+    <div class="top">‹ Dezembro ›</div>
+    <div class="kpi"><div><b>86</b>atendimentos</div><div><b>R$ 7.240</b>faturamento</div><div><b>3</b>faltas</div><div><b>R$ 84</b>ticket médio</div></div>
+    <div class="sect">Mais feitos</div>
+    <div class="s">Escova + lavagem</div><div class="bar" style="width:90%"></div>
+    <div class="s">Corte</div><div class="bar" style="width:65%"></div>
+    <div class="s">Progressiva</div><div class="bar" style="width:40%"></div>
+    <div class="nav"><span>Hoje</span><span>Agenda</span><span>Clientes</span><span class="a">Mais</span></div>
+  </div></div>
+  <div class="tela"><p class="cap"><span class="n">16</span>Ajustes</p><div class="phone leide">
+    <div class="top">‹ Ajustes</div>
+    <div class="toggle"><span>Horário de funcionamento</span><span>›</span></div>
+    <div class="toggle"><span>Antecedência: 2 a 7 dias</span><span>›</span></div>
+    <div class="toggle"><span>Intervalo entre clientes: 15 min</span><span>›</span></div>
+    <div class="toggle"><span>Modelos de mensagem</span><span>›</span></div>
+    <div class="toggle"><span>Notificações</span><span class="sw on"></span></div>
+    <div class="toggle"><span><b>Fidelidade</b></span><span class="sw"></span></div>
+    <div class="toggle"><span>Sair</span><span></span></div>
+    <div class="nav"><span>Hoje</span><span>Agenda</span><span>Clientes</span><span class="a">Mais</span></div>
+  </div></div>
+</div>
+
+<h2>Fidelidade <small>· módulo separado, começa DESLIGADO · a Leidiana decide caso a caso</small></h2>
+<div class="row">
+  <div class="tela"><p class="cap"><span class="n">17</span>Fidelidade</p><div class="phone leide">
+    <div class="top">‹ Fidelidade</div>
+    <div class="sect">🎂 Aniversariantes de dezembro</div>
+    <div class="card"><div><div class="t">Joana · 18/12</div><div class="s">último mimo: —</div></div><span style="margin-left:auto">💬</span></div>
+    <div class="card"><div><div class="t">Bia · 27/12</div><div class="s">último mimo: hidratação (2025)</div></div><span style="margin-left:auto">💬</span></div>
+    <div class="sect">🤝 Indicações</div>
+    <div class="card"><div><div class="t">Maria indicou Carla</div><div class="s">vale após Carla ser atendida</div></div><span class="badge">Aguarda</span></div>
+    <div class="btn sec">+ Registrar mimo</div>
+  </div></div>
+  <div style="align-self:center; max-width: 900px; font-size: 13px; color:#6d5b63; line-height:1.6; padding-left: 14px;">
+    <b>Como ler:</b> cada retângulo é uma tela do celular. As setas do fluxo da cliente seguem os números 1 a 6.<br>
+    <b>O que NÃO é definitivo aqui:</b> cores, fontes, ícones e o logo. Isso é a etapa 3, em que você escolhe entre 2 visuais.<br>
+    <b>Valores e nomes</b> (Maria, R$ 7.240 etc.) são só exemplo.
+  </div>
+</div>
+</body></html>

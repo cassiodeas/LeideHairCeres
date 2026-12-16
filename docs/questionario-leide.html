@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Questionário do App — Leide Hair</title>
+<style>
+  @page { size: A4; margin: 14mm 15mm 14mm 15mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "DejaVu Sans", Arial, sans-serif; color: #2a2228; font-size: 10.2pt; line-height: 1.35; margin: 0; }
+  .accent { color: #8a4d6e; }
+  header { border-bottom: 2px solid #8a4d6e; padding-bottom: 6px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: flex-end; }
+  header h1 { font-size: 17pt; margin: 0; letter-spacing: .5px; }
+  header .sub { font-size: 9pt; color: #6d6168; }
+  header .data { font-size: 9pt; text-align: right; color: #6d6168; }
+  .intro { background: #f6eef2; border-radius: 6px; padding: 7px 10px; font-size: 9.2pt; margin-bottom: 10px; }
+  .q { margin-bottom: 14px; page-break-inside: avoid; }
+  .q h2 { font-size: 11pt; margin: 0 0 4px; }
+  .q h2 .n { display: inline-block; width: 20px; height: 20px; border-radius: 50%; background: #8a4d6e; color: #fff; text-align: center; line-height: 20px; font-size: 9.5pt; margin-right: 6px; }
+  .hint { font-size: 8.6pt; color: #6d6168; margin: 0 0 5px 26px; }
+  .opts { margin-left: 26px; }
+  .opt { display: inline-block; margin: 2px 18px 2px 0; white-space: nowrap; }
+  .box { display: inline-block; width: 11px; height: 11px; border: 1.3px solid #2a2228; border-radius: 2px; vertical-align: -1px; margin-right: 5px; }
+  .line { display: inline-block; border-bottom: 1px solid #8f858b; min-width: 60px; height: 13px; vertical-align: -2px; }
+  .w40 { min-width: 40px; } .w80 { min-width: 80px; } .w140 { min-width: 140px; } .w220 { min-width: 220px; }
+  .row { margin: 4px 0 4px 26px; }
+  .writelines { margin-left: 26px; }
+  .writelines div { border-bottom: 1px solid #b8aeb3; height: 26px; }
+  table { border-collapse: collapse; width: 100%; font-size: 8.8pt; }
+  th, td { border: 1px solid #b8aeb3; padding: 3px 4px; vertical-align: middle; }
+  th { background: #f6eef2; font-weight: 600; text-align: center; font-size: 8.3pt; line-height: 1.2; }
+  td { height: 36px; }
+  td.c { text-align: center; white-space: nowrap; font-size: 8.3pt; }
+  td.num { text-align: center; color: #8a4d6e; font-weight: 700; width: 18px; }
+  .ex td { color: #8a4d6e; font-style: italic; height: 22px; }
+  .sub-q { margin: 6px 0 2px 26px; font-weight: 600; font-size: 9.8pt; }
+  .page-break { page-break-before: always; }
+  footer { margin-top: 8px; font-size: 8.3pt; color: #6d6168; text-align: center; border-top: 1px solid #e3d6dd; padding-top: 5px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Leide Hair <span class="accent">·</span> Questionário do App</h1>
+    <div class="sub">Respostas da Leide para montar o aplicativo de agendamento</div>
+  </div>
+  <div class="data">Data: <span class="line w80"></span></div>
+</header>
+
+<div class="intro">
+  Marque com um <b>X</b> ou escreva nas linhas. Não precisa ser perfeito: tudo pode ser mudado depois,
+  pela área da Leide no app. Se não souber alguma resposta, deixe em branco.
+</div>
+
+<div class="q">
+  <h2><span class="n">1</span>Serviços</h2>
+  <p class="hint">Os serviços que as clientes vão poder agendar pelo app (os 6 do catálogo do WhatsApp e outros, se quiser).
+    <b>Pausa</b> = tempo em que o produto age e a Leide fica livre (ex.: progressiva). <b>Encaixe</b> = serviço rápido que cabe na pausa de outra cliente.</p>
+  <table>
+    <tr>
+      <th></th><th style="width:27%">Nome do serviço</th><th style="width:10%">Duração total</th><th style="width:11%">Preço (R$)</th>
+      <th style="width:12%">Tem pausa?</th><th style="width:15%">Pausa começa após<br>/ dura quanto</th><th style="width:12%">Pode ser<br>encaixe?</th>
+    </tr>
+    <tr class="ex"><td class="num">ex</td><td>Progressiva</td><td class="c">3h</td><td class="c">a partir de 150</td><td class="c">Sim</td><td class="c">1h / 40 min</td><td class="c">Não</td></tr>
+    <tr><td class="num">1</td><td></td><td></td><td></td><td class="c"><span class="box"></span>S <span class="box"></span>N</td><td class="c">____ / ____</td><td class="c"><span class="box"></span>S <span class="box"></span>N</td></tr>
+    <tr><td class="num">2</td><td></td><td></td><td></td><td class="c"><span class="box"></span>S <span class="box"></span>N</td><td class="c">____ / ____</td><td class="c"><span class="box"></span>S <span class="box"></span>N</td></tr>
+    <tr><td class="num">3</td><td></td><td></td><td></td><td class="c"><span class="box"></span>S <span class="box"></span>N</td><td class="c">____ / ____</td><td class="c"><span class="box"></span>S <span class="box"></span>N</td></tr>
+    <tr><td class="num">4</td><td></td><td></td><td></td><td class="c"><span class="box"></span>S <span class="box"></span>N</td><td class="c">____ / ____</td><td class="c"><span class="box"></span>S <span class="box"></span>N</td></tr>
+    <tr><td class="num">5</td><td></td><td></td><td></td><td class="c"><span class="box"></span>S <span class="box"></span>N</td><td class="c">____ / ____</td><td class="c"><span class="box"></span>S <span class="box"></span>N</td></tr>
+    <tr><td class="num">6</td><td></td><td></td><td></td><td class="c"><span class="box"></span>S <span class="box"></span>N</td><td class="c">____ / ____</td><td class="c"><span class="box"></span>S <span class="box"></span>N</td></tr>
+    <tr><td class="num">7</td><td></td><td></td><td></td><td class="c"><span class="box"></span>S <span class="box"></span>N</td><td class="c">____ / ____</td><td class="c"><span class="box"></span>S <span class="box"></span>N</td></tr>
+    <tr><td class="num">8</td><td></td><td></td><td></td><td class="c"><span class="box"></span>S <span class="box"></span>N</td><td class="c">____ / ____</td><td class="c"><span class="box"></span>S <span class="box"></span>N</td></tr>
+  </table>
+</div>
+
+<div class="q">
+  <h2><span class="n">2</span>Mostrar o preço no app?</h2>
+  <div class="opts">
+    <span class="opt"><span class="box"></span>Sim, o preço exato</span>
+    <span class="opt"><span class="box"></span>"A partir de R$ ..."</span>
+    <span class="opt"><span class="box"></span>Não mostrar preço</span>
+    <span class="opt"><span class="box"></span>Depende do serviço</span>
+  </div>
+</div>
+
+<div class="q">
+  <h2><span class="n">3</span>Intervalos na agenda</h2>
+  <div class="sub-q">Horário de almoço?</div>
+  <div class="row">
+    <span class="opt"><span class="box"></span>Não paro para almoçar</span>
+    <span class="opt"><span class="box"></span>Sim, das <span class="line w40"></span> às <span class="line w40"></span></span>
+    <span class="opt">Também no sábado? <span class="box"></span>Sim <span class="box"></span>Não</span>
+  </div>
+  <div class="sub-q">Tempo entre uma cliente e outra (arrumar, limpar, respirar):</div>
+  <div class="row">
+    <span class="opt"><span class="box"></span>Nenhum</span>
+    <span class="opt"><span class="box"></span>10 min</span>
+    <span class="opt"><span class="box"></span>15 min</span>
+    <span class="opt"><span class="box"></span>30 min</span>
+    <span class="opt"><span class="box"></span>Outro: <span class="line w40"></span></span>
+  </div>
+</div>
+
+<div class="q">
+  <h2><span class="n">4</span>Cores do app</h2>
+  <div class="opts">
+    <span class="opt"><span class="box"></span>Rosé Elegante</span>
+    <span class="opt"><span class="box"></span>Preto &amp; Lilás</span>
+    <span class="opt"><span class="box"></span>Tanto faz</span>
+    <span class="opt"><span class="box"></span>Outra ideia: <span class="line w140"></span></span>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<header>
+  <div>
+    <h1>Leide Hair <span class="accent">·</span> Questionário do App</h1>
+    <div class="sub">continuação</div>
+  </div>
+  <div class="data">Página 2</div>
+</header>
+
+<div class="q">
+  <h2><span class="n">5</span>Programa de fidelidade</h2>
+  <p class="hint">Fica desligado no começo. A Leide decide quando ligar e pode mudar as regras depois.</p>
+
+  <div class="sub-q">a) Pontos por atendimento?</div>
+  <div class="row">
+    <span class="opt"><span class="box"></span>Não</span>
+    <span class="opt"><span class="box"></span>Sim: a cada <span class="line w40"></span> atendimentos, a cliente ganha <span class="line w220"></span></span>
+  </div>
+  <div class="row">
+    <span class="opt">Os pontos vencem? <span class="box"></span>Não <span class="box"></span>Sim, depois de <span class="line w40"></span> meses</span>
+  </div>
+
+  <div class="sub-q">b) Aniversário da cliente:</div>
+  <div class="row">
+    <span class="opt"><span class="box"></span>Nada</span>
+    <span class="opt"><span class="box"></span>Só uma mensagem de parabéns</span>
+    <span class="opt"><span class="box"></span>Desconto de <span class="line w40"></span>%</span>
+    <span class="opt"><span class="box"></span>Um mimo: <span class="line w140"></span></span>
+  </div>
+  <div class="row">
+    <span class="opt">Vale para: <span class="box"></span>o dia <span class="box"></span>a semana <span class="box"></span>o mês do aniversário</span>
+  </div>
+
+  <div class="sub-q">c) Indicar uma amiga:</div>
+  <div class="row">
+    <span class="opt"><span class="box"></span>Nada</span>
+    <span class="opt">Quem indica ganha: <span class="line w140"></span></span>
+    <span class="opt">A amiga ganha: <span class="line w140"></span></span>
+  </div>
+  <div class="row">
+    <span class="opt">Só vale depois que a amiga for atendida? <span class="box"></span>Sim <span class="box"></span>Não</span>
+  </div>
+
+  <div class="sub-q">d) Outra ideia de recompensa:</div>
+  <div class="writelines"><div></div><div></div></div>
+</div>
+
+<div class="q">
+  <h2><span class="n">6</span>Jeito de escrever as mensagens do WhatsApp</h2>
+  <p class="hint">Confirmação, recusa e lembrete saem do WhatsApp da Leide, com a mensagem já pronta.</p>
+  <div class="opts">
+    <span class="opt"><span class="box"></span>Carinhoso, com emoji 💜</span>
+    <span class="opt"><span class="box"></span>Simpático, sem emoji</span>
+    <span class="opt"><span class="box"></span>Mais formal</span>
+  </div>
+  <div class="sub-q">Escreva como você costuma confirmar um horário hoje:</div>
+  <div class="writelines"><div></div><div></div><div></div></div>
+</div>
+
+<div class="q">
+  <h2><span class="n">7</span>Lembrete antes do horário</h2>
+  <div class="opts">
+    <span class="opt"><span class="box"></span>Não precisa</span>
+    <span class="opt"><span class="box"></span>Na véspera</span>
+    <span class="opt"><span class="box"></span>No mesmo dia, de manhã</span>
+    <span class="opt"><span class="box"></span>Os dois</span>
+  </div>
+</div>
+
+<div class="q">
+  <h2><span class="n">8</span>Algo mais que você gostaria no app?</h2>
+  <div class="writelines"><div></div><div></div><div></div><div></div></div>
+</div>
+
+<footer>
+  Leide Hair Salão de Beleza · Av. Leopoldina Salgado, 498A, Centro, Ceres-GO · (62) 98442-5880 · @leidehairceres
+</footer>
+
+</body>
+</html>
