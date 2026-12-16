@@ -1,7 +1,7 @@
 # Spec: App do Salão Leide Hair — V1
 
 > Fonte: `BRIEFING.md` e `docs/DECISOES.md` (entrevista de 06–07/12/2026).
-> Status: **aguardando aprovação do Cássio**.
+> Status: **aprovado pelo Cássio em 16/12/2026**.
 
 ## Premissas (corrigir antes de aprovar)
 
