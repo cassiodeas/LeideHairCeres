@@ -3,9 +3,12 @@
 Leia o `CONTRIBUTING.md` antes de mudar código e siga as regras dele, principalmente:
 
 - Nunca faça push direto na `main`; trabalhe em branch e abra PR.
-- Não quebre o formato dos dados em `localStorage` sem migração em `load()`.
-- Aumente a versão de `CACHE` em `sw.js` ao mudar arquivos cacheados.
-- Sem dependências externas; textos em português do Brasil; use `esc()` para dados do usuário.
+- Antes do PR rode `npm run lint`, `npm test` e `npm run build`. Todos precisam passar.
+- Stack: Vite + React + TypeScript estrito (PWA), Supabase e Vercel (veja `SPEC.md`, seção 5).
+- Textos da interface em português do Brasil, todos em `src/textos.ts`. Nunca use `dangerouslySetInnerHTML` com dado da cliente.
+- Senhas e chaves só no `.env` (nunca no código). Novas variáveis entram também no `.env.example`, sem valor.
+- Regras de horário são funções puras em `src/regras/`, com testes e cobertura mínima de 90%.
+- `legado/` é o app antigo, congelado: não mude nada lá. Ele será apagado depois do lançamento.
 
 ## Projeto Leide Hair
 

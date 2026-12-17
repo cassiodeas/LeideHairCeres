@@ -29,7 +29,7 @@ Tamanho: P = 1–2 arquivos · M = 3–5 arquivos. Nenhuma tarefa passa de ~5 ar
 
 ## Fase 2 — Fundação
 
-- [ ] **2.1 Projeto novo (Vite + React + TS + PWA) e app antigo em `legado/`** — M
+- [ ] **2.1 Projeto novo (Vite + React + TS + PWA) e app antigo em `legado/`** — M (código pronto no PR; falta só ligar a prévia da Vercel, depois da 0.1)
   - Aceite: `npm run dev`, `build`, `test` e `lint` funcionam; CI roda nos PRs; `.env.example` sem valores; CONTRIBUTING e CLAUDE atualizados para o novo stack
   - Verificar: CI verde; prévia da Vercel abre a página vazia com o nome do salão
   - Depende de: 0.1

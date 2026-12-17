@@ -1,0 +1,17 @@
+/* Base provisória. O visual completo (fonte Figtree, botões, cartões) vem na tarefa 1.3. */
+:root {
+  --cor-primaria: #a3456a;
+  --cor-texto: #231a1f;
+  --cor-suave: #6a5862;
+  --cor-fundo: #ffffff;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  color: var(--cor-texto);
+  background: var(--cor-fundo);
+}
+* { box-sizing: border-box; margin: 0; }
+.pagina { max-width: 480px; margin: 0 auto; padding: 48px 20px; }
+.topo { display: flex; align-items: center; gap: 12px; }
+.topo h1 { font-size: 1.4rem; font-weight: 800; }
+.topo p { color: var(--cor-suave); font-size: 0.9rem; }
+.aviso { margin-top: 32px; font-size: 1.1rem; }

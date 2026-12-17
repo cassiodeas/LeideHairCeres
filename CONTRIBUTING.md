@@ -1,78 +1,84 @@
-# Guia de desenvolvimento — App Salão
+# Guia de desenvolvimento: Leide Hair
 
 Bem-vindo(a)! Este guia explica como o projeto está organizado e como enviar mudanças.
+Antes de começar, leia o [`SPEC.md`](SPEC.md), que diz o que o app faz e por quê.
 
 ## Fluxo de trabalho
 
-- A branch **`main`** é a versão estável. **Ninguém faz push direto nela.**
+- A branch **`main`** é a versão estável e vai para o ar sozinha pela Vercel. **Ninguém faz push direto nela.**
 - Toda mudança vai em uma branch própria e entra por **pull request (PR)**, que precisa da
-  aprovação do Cássio antes do merge.
+  aprovação do Cássio antes do merge. Cada PR ganha uma prévia da Vercel para conferir no celular.
 
 ```bash
 git checkout main && git pull
-git checkout -b tipo/descricao-curta   # ex.: feat/identidade-visual, fix/conflito-horario
+git checkout -b tipo/descricao-curta   # ex.: feat/escolher-horario, fix/intervalo-sabado
 # ... faça as mudanças ...
-git add -A && git commit -m "feat: aplica cores e logo do salão"
+npm run lint && npm test && npm run build
+git add -A && git commit -m "feat: tela de escolher horário"
 git push -u origin tipo/descricao-curta
 # abra o PR no GitHub e preencha o modelo
 ```
 
 Prefixos de branch e commit: `feat` (funcionalidade), `fix` (correção), `style` (visual),
-`docs` (documentação), `refactor` (reorganização sem mudar comportamento).
+`docs` (documentação), `refactor` (reorganização sem mudar comportamento), `chore` (manutenção).
 
 PRs pequenos e com um único assunto são revisados mais rápido.
 
 ## Rodando localmente
 
-Não há build nem dependências. Basta servir a pasta:
+Precisa do **Node 22** ou mais novo.
 
 ```bash
-python3 -m http.server 8000
-# abra http://localhost:8000
+npm install
+cp .env.example .env     # preencha com as chaves do Supabase de TESTE
+npm run dev              # http://localhost:5173
 ```
 
-Use o modo de celular do DevTools (largura ~400 px): o app é pensado primeiro para celular.
+| Comando | Para que serve |
+|---|---|
+| `npm run dev` | Roda o app no computador, recarregando a cada mudança |
+| `npm run build` | Confere os tipos e gera a versão de produção em `dist/` |
+| `npm test` | Testes das regras (Vitest) |
+| `npm run test:cobertura` | Testes com cobertura (mínimo de 90% em `src/regras/`) |
+| `npm run test:e2e` | Testes de ponta a ponta no celular simulado (Playwright) |
+| `npm run lint` | Confere o padrão do código (ESLint) |
 
-> **Cache do service worker:** o `sw.js` guarda os arquivos para funcionar offline. Se uma
-> mudança não aparecer, use DevTools → Application → Service Workers → "Update on reload",
-> ou recarregue com Ctrl+Shift+R.
+Use o modo de celular do DevTools (largura ~400 px): o app é pensado primeiro para celular Android.
 
 ## Organização do código
 
-| Arquivo | Conteúdo |
-|---|---|
-| `index.html` | Estrutura: topo, área `#view`, barra de abas, modal e toast |
-| `styles.css` | Todo o visual. **As cores da marca ficam nas variáveis `:root`** no topo |
-| `app.js` | Toda a lógica, dividida em seções comentadas (Armazenamento, Agenda, Clientes, Serviços, Equipe, Caixa, Ajustes) |
-| `sw.js` | Service worker (cache offline) |
-| `manifest.json` / `icon.svg` | Instalação na tela inicial (nome, cores e ícone do app) |
-
-### Como o `app.js` funciona
-
-- Todos os dados ficam no objeto `db`, salvo no `localStorage` com a chave `salao-dados-v1`.
-  Depois de alterar `db`, chame `save()`.
-- `render()` redesenha a aba atual. Cada aba tem uma função `renderXxx(v)` que monta o HTML.
-- Formulários usam `abrirModal(html, onSubmit, onRender)`. O `onSubmit` recebe o `FormData` e
-  o `value` do botão clicado; retornar `false` mantém o modal aberto.
-- **Sempre use `esc()`** ao colocar no HTML um texto digitado pelo usuário (evita quebra de
-  layout e injeção de código).
-- Valores em dinheiro: `brl()`. Datas são strings `AAAA-MM-DD`; horas, `HH:MM`.
+```
+src/
+  cliente/      telas da cliente
+  leide/        telas da área da Leide
+  fidelidade/   módulo de fidelidade (carregado só se ligado)
+  componentes/  botões, cartões, calendário, logo
+  regras/       lógica pura (horários livres, encaixe, mensagens) + testes
+  lib/          conexão Supabase, WhatsApp, notificações
+  textos.ts     TODOS os textos da interface
+supabase/       migrações do banco e Edge Functions
+e2e/            testes Playwright
+public/         ícones do app
+legado/         app antigo, congelado (será apagado após o lançamento)
+```
 
 ## Regras importantes
 
-1. **Não quebre os dados já salvos.** Se mudar o formato de `db`, escreva uma migração em
-   `load()` e explique no PR. Se o formato mudar sem migração, os salões perdem os dados.
-2. **Ao mudar qualquer arquivo listado em `sw.js`, aumente a versão** de `CACHE`
-   (`salao-v1` → `salao-v2`), senão os aparelhos continuam com a versão antiga.
-3. Nada de bibliotecas externas ou CDN sem combinar antes: o app precisa funcionar offline.
-4. Textos da interface em português do Brasil.
-5. Teste no celular (ou no modo celular do navegador) antes de abrir o PR.
+1. **Senhas e chaves nunca entram no código.** Ficam no `.env` (que não vai para o GitHub) e
+   nas configurações da Vercel. Toda variável nova entra no `.env.example`, sem o valor.
+2. **A cliente nunca lê as tabelas direto.** Ela só usa as funções do banco
+   (`horarios_livres`, `criar_pedido`, `ver_horario`). As tabelas têm RLS ligado.
+3. **Regras de horário em `src/regras/`**, como funções puras e testadas. Mudou uma regra? Mude o teste junto.
+4. **Textos em português do Brasil, todos em `src/textos.ts`**, curtos e no jeito da Leide.
+   Há um teste que barra uma palavra proibida pela marca (veja o `PRODUCT.md`).
+5. **Dados da cliente:** só nome, WhatsApp e histórico (LGPD). Nunca use `dangerouslySetInnerHTML`.
+6. **Mudança no banco** é sempre uma migração nova em `supabase/migrations/`. Teste primeiro no
+   projeto de teste do Supabase; na produção, só com o ok do Cássio.
+7. Não mexa em `legado/`.
 
 ## Identidade visual
 
-Para trocar a marca do salão:
-
-- Cores: variáveis em `styles.css` (`--pri`, `--pri-l`, `--bg`, …) **e** `theme_color` /
-  `background_color` em `manifest.json` **e** `<meta name="theme-color">` no `index.html`.
-- Nome: `DEFAULT.config.nome` em `app.js` e `name`/`short_name` em `manifest.json`.
-- Ícone: substitua `icon.svg` (e, se possível, adicione PNGs 192×192 e 512×512 no manifest).
+O visual segue o padrão dos apps de agenda (veja `PRODUCT.md` e `docs/design/`).
+As cores ficam nas variáveis do topo de `src/estilo.css`; a cor da barra do celular fica no
+`index.html` (`theme-color`) e no manifesto em `vite.config.ts`. O logo é o componente
+`src/componentes/LogoFio.tsx` (o ícone do app é `public/icone.svg`).
