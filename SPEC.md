@@ -60,7 +60,7 @@ O app tem que funcionar 100% com a `fidelidade` desligada.
 | Corte + hidratação + escova | 1h30 | R$ 160 | 15 min logo no início | não |
 | Lavagem | 15 min | R$ 20 | não | **sim** |
 
-- **Preço:** cada serviço tem a opção **"mostrar preço no app"**, que a Leide liga ou desliga. Ela também escolhe se o preço aparece como valor fixo ou como "a partir de".
+- **Preço:** cada serviço tem a opção **"mostrar preço no app"**, que a Leide liga ou desliga. **Vem desligada**: a cliente não vê preço de serviço até a Leide ligar (decisão do Cássio em 17/12/2026). Ela também escolhe se o preço aparece como valor fixo ou como "a partir de".
 - **Encaixe:** um serviço marcado como encaixe pode ocupar a **pausa** de outro, se couber junto com o intervalo de 15 min. Hoje, só a **lavagem** cabe na **pausa da coloração**.
 - **Nunca** citar "formol" em nenhum texto.
 
@@ -111,7 +111,7 @@ Resumo visual em `docs/telas-v1.png`.
 
 **Cliente**
 1. **Início:** logo, botão **Agendar horário**, Serviços, Produtos, Meus horários, e os botões Como chegar, Instagram, Avaliar no Google e WhatsApp.
-2. **Escolher serviço:** lista com foto, duração e preço (quando visível).
+2. **Escolher serviço:** lista com foto e duração (preço só se a Leide ligar).
 3. **Escolher dia:** os dias de 2 a 7 à frente, com os dias sem vaga apagados.
 4. **Escolher horário:** só os horários livres.
 5. **Seus dados:** nome, WhatsApp, consentimento e o botão **Pedir horário**.

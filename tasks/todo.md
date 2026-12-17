@@ -14,11 +14,11 @@ Tamanho: P = 1–2 arquivos · M = 3–5 arquivos. Nenhuma tarefa passa de ~5 ar
 
 ## Fase 1 — Identidade visual (Impeccable)
 
-- [ ] **1.1 `/impeccable init` com a identidade Leide Hair** — M
+- [x] **1.1 `/impeccable init` com a identidade Leide Hair** — M
   - Aceite: paleta Rosé Elegante, fontes, tom (estilo, autoridade, beleza feminina) e logo "Fio" (monograma LH com o fio de cabelo) registrados no contexto de design do projeto
   - Verificar: o Cássio confere o resumo da identidade
   - Depende de: nada
-- [ ] **1.2 `/impeccable shape` → 2 opções de visual para a Início e a Escolher horário** — M
+- [x] **1.2 `/impeccable shape` → 2 opções de visual para a Início e a Escolher horário** — M
   - Aceite: 2 propostas diferentes, mostradas em print de celular
   - Verificar: **o Cássio (e a Leide) escolhem uma**
   - Depende de: 1.1
