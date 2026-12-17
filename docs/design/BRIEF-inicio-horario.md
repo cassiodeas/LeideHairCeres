@@ -1,6 +1,6 @@
 # Brief de design: Início e Escolher horário
 
-Resultado do `/impeccable shape` da tarefa 1.2. Status: **aguardando confirmação do Cássio**.
+Resultado do `/impeccable shape` da tarefa 1.2. Status: **aprovado pelo Cássio em 17/12/2026** (sem preço de serviço).
 Rascunho visual: `padrao-agenda.png` (nesta pasta). As cores e o tamanho das telas no rascunho são uma referência, não a versão final.
 
 ## Para quem e para quê
@@ -21,7 +21,7 @@ Rascunho visual: `padrao-agenda.png` (nesta pasta). As cores e o tamanho das tel
 - Aviso "Aberto agora / Fechado, abre amanhã às 9h".
 - Botão grande **Agendar horário**.
 - Cartão **Seu próximo horário**, com a situação dele: *Aguardando a Leide confirmar* (amarelo) ou *Confirmado* (verde).
-- Prévia de serviços com o preço, e o link "Ver todos".
+- Prévia de serviços **sem preço** (nome e duração), e o link "Ver todos".
 - Menu de baixo: Início · Serviços · Meus horários · Salão.
 
 **Escolher horário (passo 2 de 3)**
@@ -29,7 +29,7 @@ Rascunho visual: `padrao-agenda.png` (nesta pasta). As cores e o tamanho das tel
 - O serviço escolhido aparece no alto, com o link "Trocar".
 - Faixa de dias que vai de hoje até 7 dias à frente. Ficam apagados os dias antes da antecedência mínima de 2 dias e o domingo.
 - Horários em grade de 3 colunas, separados em Manhã e Tarde.
-- Rodapé fixo com o resumo (dia, hora de início e de fim, preço) e o botão **Continuar**.
+- Rodapé fixo com o resumo (dia, hora de início e de fim) e o botão **Continuar**. Sem preço.
 
 ## Situações que precisam de tela
 - Cliente sem horário marcado: o cartão some e o botão continua.
@@ -41,6 +41,7 @@ Rascunho visual: `padrao-agenda.png` (nesta pasta). As cores e o tamanho das tel
 - Progressiva: aparece "Duração de 3h a 5h; reservamos 5h". O horário só aparece se as 5h couberem antes do fechamento.
 
 ## Limites
+- Preço de serviço não aparece para a cliente, a não ser que a Leide ligue "mostrar preço" naquele serviço.
 - Nunca escrever "formol". Não mostrar nota nem avaliações do Google.
 - Contraste WCAG 2.2 AA. Funciona com a letra do celular aumentada.
 - O visual nasce aqui e é montado de verdade na tarefa 1.3 (visual base).
