@@ -1,33 +1,16 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#8e3b74">
-  <title>Salão — Gestão</title>
-  <link rel="manifest" href="manifest.json">
-  <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <header class="topbar">
-    <h1 id="salonName">Meu Salão</h1>
-  </header>
-
-  <main id="view"></main>
-
-  <nav class="tabs">
-    <button data-tab="agenda" class="active">📅<span>Agenda</span></button>
-    <button data-tab="clientes">👤<span>Clientes</span></button>
-    <button data-tab="servicos">✂️<span>Serviços</span></button>
-    <button data-tab="equipe">💇<span>Equipe</span></button>
-    <button data-tab="caixa">💰<span>Caixa</span></button>
-    <button data-tab="config">⚙️<span>Ajustes</span></button>
-  </nav>
-
-  <dialog id="modal"><form method="dialog" id="modalForm"></form></dialog>
-  <div id="toast"></div>
-
-  <script src="app.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#a3456a" />
+    <meta name="description" content="Agende seu horário no Leide Hair Salão de Beleza, em Ceres-GO." />
+    <link rel="icon" href="/icone.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icone-192.png" />
+    <title>Leide Hair Salão de Beleza</title>
+  </head>
+  <body>
+    <div id="raiz"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>

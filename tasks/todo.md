@@ -14,11 +14,11 @@ Tamanho: P = 1–2 arquivos · M = 3–5 arquivos. Nenhuma tarefa passa de ~5 ar
 
 ## Fase 1 — Identidade visual (Impeccable)
 
-- [ ] **1.1 `/impeccable init` com a identidade Leide Hair** — M
+- [x] **1.1 `/impeccable init` com a identidade Leide Hair** — M
   - Aceite: paleta Rosé Elegante, fontes, tom (estilo, autoridade, beleza feminina) e logo "Fio" (monograma LH com o fio de cabelo) registrados no contexto de design do projeto
   - Verificar: o Cássio confere o resumo da identidade
   - Depende de: nada
-- [ ] **1.2 `/impeccable shape` → 2 opções de visual para a Início e a Escolher horário** — M
+- [x] **1.2 `/impeccable shape` → 2 opções de visual para a Início e a Escolher horário** — M
   - Aceite: 2 propostas diferentes, mostradas em print de celular
   - Verificar: **o Cássio (e a Leide) escolhem uma**
   - Depende de: 1.1
@@ -29,7 +29,7 @@ Tamanho: P = 1–2 arquivos · M = 3–5 arquivos. Nenhuma tarefa passa de ~5 ar
 
 ## Fase 2 — Fundação
 
-- [ ] **2.1 Projeto novo (Vite + React + TS + PWA) e app antigo em `legado/`** — M
+- [ ] **2.1 Projeto novo (Vite + React + TS + PWA) e app antigo em `legado/`** — M (código pronto no PR; falta só ligar a prévia da Vercel, depois da 0.1)
   - Aceite: `npm run dev`, `build`, `test` e `lint` funcionam; CI roda nos PRs; `.env.example` sem valores; CONTRIBUTING e CLAUDE atualizados para o novo stack
   - Verificar: CI verde; prévia da Vercel abre a página vazia com o nome do salão
   - Depende de: 0.1

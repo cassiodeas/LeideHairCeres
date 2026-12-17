@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#8e3b74">
+  <title>Salão — Gestão</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1 id="salonName">Meu Salão</h1>
+  </header>
+
+  <main id="view"></main>
+
+  <nav class="tabs">
+    <button data-tab="agenda" class="active">📅<span>Agenda</span></button>
+    <button data-tab="clientes">👤<span>Clientes</span></button>
+    <button data-tab="servicos">✂️<span>Serviços</span></button>
+    <button data-tab="equipe">💇<span>Equipe</span></button>
+    <button data-tab="caixa">💰<span>Caixa</span></button>
+    <button data-tab="config">⚙️<span>Ajustes</span></button>
+  </nav>
+
+  <dialog id="modal"><form method="dialog" id="modalForm"></form></dialog>
+  <div id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
